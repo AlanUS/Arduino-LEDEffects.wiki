@@ -20,5 +20,5 @@ This will create a folder in the Arduino "libraries" folder and unzip all files 
 You may wish to rename that folder into "LEDEffects" without version number and other prefix for clarity. Changing the folder name has no incidence on the Arduino IDE, nor on compilation.
 
 ##To use the library:
-Select "Sketch -> Include Library -> LEDEffects" to import the library to your sketch. An "#include <<LEDEffects.h>>" line will appear at the top of your sketch.
+Select "Sketch -> Include Library -> LEDEffects" to import the library to your sketch. An "#include << LEDEffects.h >>" line will appear at the top of your sketch.
 
