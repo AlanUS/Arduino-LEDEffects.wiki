@@ -1,1 +1,1 @@
-Methods
+[Methods](https://github.com/AlanUS/Arduino-LEDEffects/wiki/Methods)
