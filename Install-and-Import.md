@@ -1,6 +1,7 @@
 # Install and Import
 ## Manual installation:
 Create a `LEDEffects` folder in your Arduino `libraries` folder. To identify this location open `File -> Preferences`.
+
 Unzip all files into that folder.
 
 ##Installation from Arduino IDE:
