@@ -1,2 +1,0 @@
-# LEDEffects
-Arduino Library
