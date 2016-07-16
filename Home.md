@@ -1,8 +1,6 @@
 Welcome to Alain LM's Arduino wiki!
 
-# Libraries
-
-## [LEDEffects](https://github.com/AlanUS/Arduino/wiki/LEDEffects)
+# LEDEffects
 
 An Arduino library to handle multiple LEDs in parallel without blocking the Arduino.
 
