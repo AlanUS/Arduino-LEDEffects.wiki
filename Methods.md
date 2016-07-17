@@ -11,7 +11,7 @@ _Initialise le pin auquel la LED est assigné, ainsi que les variables internes_
   
 ##readPin()  
 _arguments_: none  
-_returns_: nothing (`void`)  
+_returns_: pin number (`byte/uint8_t`)  
   
 _Description_:  
 returns pin number to which LED is attached.  
