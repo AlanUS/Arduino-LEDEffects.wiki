@@ -43,14 +43,6 @@ non permanentes._
   
 see: [https://www.arduino.cc/en/Reference/Millis](https://www.arduino.cc/en/Reference/Millis)  
   
-##handleBlinking()  
-_arguments_: none  
-_returns_: nothing (`void`)  
-  
-_Description_:  
-handles blinking of the LED, if required. Otherwise turn on LED.  
-_gère le clignotement de la LED, si besoin. Sinon allume la LED_.  
-  
 ##off()  
 _arguments_: none  
 _returns_: nothing (`void`)  
