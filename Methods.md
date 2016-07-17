@@ -13,7 +13,7 @@ _Initialise le pin auquel la LED est assigné, ainsi que les variables internes_
 _arguments_: none  
 _returns_: nothing (void)  
   
-_Description:  
+Description:  
 returns pin number to which LED is attached.  
 _retourne le numéro de pin auquel la LED est assignée._  
   
