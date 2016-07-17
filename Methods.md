@@ -2,28 +2,28 @@
 
   
 ##attach()  
-arguments: pin number (byte/uint8_t)  
-returns: nothing (void)  
+_Arguments_: pin number (byte/uint8_t)  
+_returns_: nothing (void)  
   
-Description:  
+_Description_:  
 initialize the Pin to which the LED is attached, as well as all internal variables.  
-Initialise le pin auquel la LED est assigné, ainsi que les variables internes.  
+_Initialise le pin auquel la LED est assigné, ainsi que les variables internes.  _
   
 ##readPin()  
-arguments: none  
-returns: nothing (void)  
+_arguments_: none  
+_returns_: nothing (void)  
   
-Description:  
-returns pin number to which LED is attached.  
+_Description:  
+_returns_ pin number to which LED is attached.  
 retourne le numéro de pin auquel la LED est assignée.  
   
 ##update()  
-arguments: none  
-returns: nothing (void)  
+_arguments_: none  
+_returns_: nothing (void)  
   
 IMPORTANT: To be called at each cycle in the main loop of the Arduino program  
   
-Description:  
+_Description:  
 Depending on the setpoint of the LED and of its timers (on time, blink time) values,  
 sets the LED to LOW (off) or HIGH (on) state.  
   
@@ -46,58 +46,58 @@ non permanentes.
 see: https://www.arduino.cc/en/Reference/Millis  
   
 ##handleBlinking()  
-arguments: none  
-returns: nothing (void)  
+_arguments_: none  
+_returns_: nothing (void)  
   
-Description:  
+_Description:  
 handles blinking of the LED, if required. Otherwise turn on LED.  
 gère le clignotement de la LED, si besoin. Sinon allume la LED.  
   
 ##off()  
-arguments: none  
-returns: nothing (void)  
+_arguments_: none  
+_returns_: nothing (void)  
   
-Description:  
+_Description:  
 turn off LED.  
 éteint la LED.  
   
 ##on()  
-arguments: none  
-returns: nothing (void)  
+_arguments_: none  
+_returns_: nothing (void)  
   
-Description:  
+_Description:  
 turn on LED. Light up!  
 allume la LED.  
   
 ##setPermanent()  
-arguments: none  
-returns: nothing (void)  
+_arguments_: none  
+_returns_: nothing (void)  
   
-Description:  
+_Description:  
 Set the LED setpoint to be permanent (no time out) - overrides setTimer.  
 Consigne allumage permanent (pas de temporisation) - invalide setTimer.  
   
 ##setTimer()  
-arguments: timer value in ms (unsigned long)  
-returns: nothing (void)  
+_arguments_: timer value in ms (unsigned long)  
+_returns_: nothing (void)  
   
-Description:  
+_Description:  
 Set timer, expressed in ms - overrides setPermanent.  
 Initialise la temporisation (en ms) - invalide setPermanent.  
   
 ##setFixed()  
-arguments: none  
-returns: nothing (void)  
+_arguments_: none  
+_returns_: nothing (void)  
   
-Description:  
+_Description:  
 Set fixed lighting - overrides setBlink and other effects.  
 Consigne allumage fixe - invalide setBlink et autres effets.  
   
 ##setBlink()  
-arguments: blinking period in ms (unsigned int/uint16_t)  
-returns: nothing (void)  
+_arguments_: blinking period in ms (unsigned int/uint16_t)  
+_returns_: nothing (void)  
   
-Description:  
+_Description:  
 Set blink period, expressed in ms  
 LED in ON during "BlinkTime", then OFF during "BlinkTime", etc. - overrides setFixed  
 will start blinking using the current setpoint (starting cycle OFF if setpoint is OFF and vice versa)  
@@ -106,33 +106,33 @@ la LED est allumée pendant "BlinkTime", puis éteinte pendant "BlinkTime", etc.
 commencera à clignoter en utilisant la consigne courante (cycle commençant éteint si la consigne est à OFF et vice versa)  
   
 ##memSetpoint()  
-arguments: none  
-returns: nothing (void)  
+_arguments_: none  
+_returns_: nothing (void)  
   
-Description:  
+_Description:  
 memorize current setpoint.  
 mémorise la consigne courante.  
   
 ##memOn()  
-arguments: none  
-returns: nothing (void)  
+_arguments_: none  
+_returns_: nothing (void)  
   
-Description:  
+_Description:  
 memorize setpoint ON, fixed, permanent.  
 mémorise l'état allumé, fixe et permanent.  
   
 ##memOff()  
-arguments: none  
-returns: nothing (void)  
+_arguments_: none  
+_returns_: nothing (void)  
   
-Description:  
+_Description:  
 memorize setpoint OFF, fixed, permanent.  
 mémorise l'état éteint, fixe et permanent.  
   
 ##restoreSetpoint()  
-arguments: none  
-returns: nothing (void)  
+_arguments_: none  
+_returns_: nothing (void)  
   
-Description:  
+_Description:  
 restore memorized setpoint.  
 rétablit l'état mémorisé.  
