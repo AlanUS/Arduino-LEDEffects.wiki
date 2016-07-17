@@ -13,13 +13,13 @@ _Initialise le pin auquel la LED est assigné, ainsi que les variables internes_
 _arguments_: none  
 _returns_: nothing (void)  
   
-Description:  
+_Description_:  
 returns pin number to which LED is attached.  
 _retourne le numéro de pin auquel la LED est assignée._  
   
 ##update()  
 _arguments_: none  
-_returns_: nothing (void)  
+_returns_: nothing (`void`)  
   
 **IMPORTANT: To be called at each cycle in the main loop of the Arduino program ** 
   
@@ -35,11 +35,11 @@ applications.
   
 _En fonction de la consigne assignée à chaque LED et des valeurs des timers associés (durée d'allumage, fréquence de clignotement), positionne chaque LED à l'état bas (LOW / éteint) ou haut (HIGH / allumé)._  
   
-_Fonctionne sur la base de temps millis() exprimée en millisecondes.  _
-_millis() s'initialise à zéro au démarrage de l'Arduino.  _
-_S'agissant d'une variable de type "unsigned long" (32 bits), permet de disposer d'une  _
-_base de temps absolu d'environ 50 jours, ce qui est suffisant pour les applications  _
-_non permanentes._  
+_Fonctionne sur la base de temps millis() exprimée en millisecondes.  
+millis() s'initialise à zéro au démarrage de l'Arduino.  
+S'agissant d'une variable de type "unsigned long" (32 bits), permet de disposer d'une  
+base de temps absolu d'environ 50 jours, ce qui est suffisant pour les applications  
+non permanentes._  
   
 see: [https://www.arduino.cc/en/Reference/Millis](https://www.arduino.cc/en/Reference/Millis)  
   
@@ -47,7 +47,7 @@ see: [https://www.arduino.cc/en/Reference/Millis](https://www.arduino.cc/en/Refe
 _arguments_: none  
 _returns_: nothing (void)  
   
-_Description:  
+_Description_:  
 handles blinking of the LED, if required. Otherwise turn on LED.  
 _gère le clignotement de la LED, si besoin. Sinon allume la LED_.  
   
@@ -55,7 +55,7 @@ _gère le clignotement de la LED, si besoin. Sinon allume la LED_.
 _arguments_: none  
 _returns_: nothing (void)  
   
-_Description:  
+_Description_:  
 turn off LED.  
 _éteint la LED_.  
   
@@ -63,7 +63,7 @@ _éteint la LED_.
 _arguments_: none  
 _returns_: nothing (void)  
   
-_Description:  
+_Description_:  
 turn on LED. Light up!  
 _allume la LED_.  
   
@@ -71,7 +71,7 @@ _allume la LED_.
 _arguments_: none  
 _returns_: nothing (void)  
   
-_Description:  
+_Description_:  
 Set the LED setpoint to be permanent (no time out) - overrides setTimer.  
 _Consigne allumage permanent (pas de temporisation) - invalide setTimer_.  
   
@@ -79,7 +79,7 @@ _Consigne allumage permanent (pas de temporisation) - invalide setTimer_.
 _arguments_: timer value in ms (unsigned long)  
 _returns_: nothing (void)  
   
-_Description:  
+_Description_:  
 Set timer, expressed in ms - overrides setPermanent.  
 _Initialise la temporisation (en ms) - invalide setPermanent_.  
   
@@ -87,7 +87,7 @@ _Initialise la temporisation (en ms) - invalide setPermanent_.
 _arguments_: none  
 _returns_: nothing (void)  
   
-_Description:  
+_Description_:  
 Set fixed lighting - overrides setBlink and other effects.  
 _Consigne allumage fixe - invalide setBlink et autres effets_.  
   
@@ -95,19 +95,19 @@ _Consigne allumage fixe - invalide setBlink et autres effets_.
 _arguments_: blinking period in ms (unsigned int/uint16_t)  
 _returns_: nothing (void)  
   
-_Description:  
+_Description_:  
 Set blink period, expressed in ms  
 LED in ON during "BlinkTime", then OFF during "BlinkTime", etc. - overrides setFixed  
 will start blinking using the current setpoint (starting cycle OFF if setpoint is OFF and vice versa)  
-_Initialise la période de clignotement (en ms)  _
-_la LED est allumée pendant "BlinkTime", puis éteinte pendant "BlinkTime", etc.  - invalide setFixed.  _
-_commencera à clignoter en utilisant la consigne courante (cycle commençant éteint si la consigne est à OFF et vice versa)_  
+_Initialise la période de clignotement (en ms)  
+la LED est allumée pendant "BlinkTime", puis éteinte pendant "BlinkTime", etc.  - invalide setFixed.  
+commencera à clignoter en utilisant la consigne courante (cycle commençant éteint si la consigne est à OFF et vice versa)_  
   
 ##memSetpoint()  
 _arguments_: none  
 _returns_: nothing (void)  
   
-_Description:  
+_Description_:  
 memorize current setpoint.  
 _mémorise la consigne courante_.  
   
@@ -115,7 +115,7 @@ _mémorise la consigne courante_.
 _arguments_: none  
 _returns_: nothing (void)  
   
-_Description:  
+_Description_:  
 memorize setpoint ON, fixed, permanent.  
 _mémorise l'état allumé, fixe et permanent_.  
   
@@ -123,7 +123,7 @@ _mémorise l'état allumé, fixe et permanent_.
 _arguments_: none  
 _returns_: nothing (void)  
   
-_Description:  
+_Description_:  
 memorize setpoint OFF, fixed, permanent.  
 _mémorise l'état éteint, fixe et permanent_.  
   
@@ -131,6 +131,6 @@ _mémorise l'état éteint, fixe et permanent_.
 _arguments_: none  
 _returns_: nothing (void)  
   
-_Description:  
+_Description_:  
 restore memorized setpoint.  
 _rétablit l'état mémorisé_.  
