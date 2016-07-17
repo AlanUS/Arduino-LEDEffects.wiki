@@ -33,9 +33,7 @@ As this is an "unsigned long" (32 bits) variable type, this allows to get an
 absolute timebase lasting about 50 days, which is sufficient for non permanent  
 applications.  
   
-_En fonction de la consigne assignée à chaque LED et des valeurs des timers  _
-_associés (durée d'allumage, fréquence de clignotement),  _
-_positionne chaque LED à l'état bas (LOW / éteint) ou haut (HIGH / allumé)._  
+_En fonction de la consigne assignée à chaque LED et des valeurs des timers associés (durée d'allumage, fréquence de clignotement), positionne chaque LED à l'état bas (LOW / éteint) ou haut (HIGH / allumé)._  
   
 _Fonctionne sur la base de temps millis() exprimée en millisecondes.  _
 _millis() s'initialise à zéro au démarrage de l'Arduino.  _
