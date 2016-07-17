@@ -67,7 +67,7 @@ _Description_:
 Set the LED setpoint to be permanent (no time out) - overrides setTimer.  
 _Consigne allumage permanent (pas de temporisation) - invalide setTimer_.  
   
-##setTimer()  
+##setTimer(`unsigned long timer`)  
 _arguments_: timer value in ms (`unsigned long`)  
 _returns_: nothing (`void`)  
   
@@ -83,7 +83,7 @@ _Description_:
 Set fixed lighting - overrides setBlink and other effects.  
 _Consigne allumage fixe - invalide setBlink et autres effets_.  
   
-##setBlink()  
+##setBlink(`uint16_t blinkTime`)  
 _arguments_: blinking period in ms (`unsigned int/uint16_t`)  
 _returns_: nothing (`void`)  
   
